@@ -1,6 +1,6 @@
 # 👋 Hi there, I'm Sonal Balbudhe!
 
-🎓 I'm a second-year student in the **CT department**.  
+🎓 I'm a Third-year student in the **CT department**.  
 💻 Passionate about coding, creating clean UIs, and exploring new tech!
 
 ## 💡 What I’m Learning
